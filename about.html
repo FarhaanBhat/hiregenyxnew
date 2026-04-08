@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>About | HireGenyx</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+	<link rel="stylesheet" href="style/global.css">
+	<link rel="stylesheet" href="style/about.css">
+</head>
+<body>
+	<div id="navbar"></div>
+
+	<main>
+		<section class="hero">
+			<div class="hero-overlay"></div>
+			<div class="container hero-content reveal-up">
+				<p class="hero-chip">About HireGenyx</p>
+				<h1>Building high-performing teams<br>for a global future</h1>
+				<p class="hero-subtext">
+					HireGenyx is a modern talent and consulting partner helping organizations
+					hire smarter, scale faster, and execute with confidence.
+				</p>
+				<div class="hero-actions">
+					<a href="#" class="btn btn-primary">Get in Touch <span>&rarr;</span></a>
+					<a href="#services" class="btn btn-ghost">Our Services</a>
+				</div>
+			</div>
+		</section>
+
+		<section class="who-we-are">
+			<div class="container split-grid">
+				<div class="copy reveal-up">
+					<p class="section-chip">WHO WE ARE</p>
+					<h2>A strategic partner for modern organizations</h2>
+					<p>
+						HireGenyx was founded to help companies navigate an increasingly
+						competitive and complex talent landscape with clarity and precision.
+					</p>
+					<p>
+						We combine proven recruitment methodologies, domain expertise, and
+						technology-driven execution to deliver consistent, scalable results.
+					</p>
+					<p>
+						Today, we support organizations worldwide with staffing, RPO, and
+						consulting solutions designed for long-term growth.
+					</p>
+				</div>
+				<div class="image-block reveal-up">
+					<img
+						src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=80"
+						alt="Modern office workspace"
+					>
+				</div>
+			</div>
+		</section>
+
+		<section class="services" id="services">
+			<div class="container">
+				<h2 class="services-title reveal-up">What We <span>Do</span></h2>
+				<div class="service-grid">
+					<article class="service-card reveal-up">
+						<div class="icon"><i class="bi bi-bullseye" aria-hidden="true"></i></div>
+						<h3>Strategic Hiring</h3>
+						<p>Hiring strategies aligned with your business objectives.</p>
+					</article>
+					<article class="service-card reveal-up">
+						<div class="icon"><i class="bi bi-lightning-charge" aria-hidden="true"></i></div>
+						<h3>Fast Execution</h3>
+						<p>Optimized processes to reduce time-to-hire without losing quality.</p>
+					</article>
+					<article class="service-card reveal-up">
+						<div class="icon"><i class="bi bi-shield-check" aria-hidden="true"></i></div>
+						<h3>Quality Focus</h3>
+						<p>Every profile is evaluated for long-term success and fit.</p>
+					</article>
+					<article class="service-card reveal-up">
+						<div class="icon"><i class="bi bi-heart" aria-hidden="true"></i></div>
+						<h3>Partnership Model</h3>
+						<p>We work as an extension of your internal talent team.</p>
+					</article>
+					<article class="service-card reveal-up">
+						<div class="icon"><i class="bi bi-briefcase" aria-hidden="true"></i></div>
+						<h3>Consulting &amp; RPO</h3>
+						<p>From advisory to full-cycle recruitment operations.</p>
+					</article>
+					<article class="service-card reveal-up">
+						<div class="icon"><i class="bi bi-globe" aria-hidden="true"></i></div>
+						<h3>Global Talent Access</h3>
+						<p>Diverse talent pools across multiple geographies.</p>
+					</article>
+				</div>
+			</div>
+		</section>
+
+		<section class="stats">
+			<div class="container stats-grid">
+				<div class="stat-card reveal-up">
+					<h3>15<span>+</span></h3>
+					<p>Countries Served</p>
+				</div>
+				<div class="stat-card reveal-up">
+					<h3>500<span>+</span></h3>
+					<p>Successful Placements</p>
+				</div>
+				<div class="stat-card reveal-up">
+					<h3>100<span>+</span></h3>
+					<p>Clients Worldwide</p>
+				</div>
+				<div class="stat-card reveal-up">
+					<h3>10<span>+</span></h3>
+					<p>Industry Domains</p>
+				</div>
+			</div>
+		</section>
+
+		<section class="cta-banner">
+			<div class="banner-overlay"></div>
+			<div class="container">
+				<div class="cta-card reveal-up">
+					<h2>Ready to build your next high-performing team?</h2>
+					<p>
+						Whether you need strategic hiring, RPO, or consulting support,
+						HireGenyx is ready to partner with you to deliver results that scale with your business.
+					</p>
+					<div class="cta-actions">
+						<a href="#" class="btn btn-primary">Contact Us <span>&rarr;</span></a>
+						<a href="#services" class="btn btn-outline">Explore Services</a>
+					</div>
+				</div>
+			</div>
+		</section>
+	</main>
+
+	<div id="footer"></div>
+
+	<script>
+		const revealItems = document.querySelectorAll('.reveal-up');
+
+		const observer = new IntersectionObserver((entries) => {
+			entries.forEach((entry) => {
+				if (entry.isIntersecting) {
+					entry.target.classList.add('visible');
+				}
+			});
+		}, {
+			threshold: 0.2
+		});
+
+		revealItems.forEach((item) => observer.observe(item));
+	</script>
+</body>
+</html>
