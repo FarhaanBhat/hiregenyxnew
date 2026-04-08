@@ -19,7 +19,7 @@
             <div class="home-hero-overlay"></div>
             <div class="container hero-content reveal-up">
                 <p class="hero-chip">HIREGENYX</p>
-                <h1>We Deliver <span>Staff Augmentation</span><br>for Growing Businesses</h1>
+                <h1>We Deliver <span id="typedRed" class="typed-red" aria-live="polite"></span><br>for Growing Businesses</h1>
                 <p>We help organizations scale faster with staff augmentation, RPO and proposal development solutions.</p>
                 <div class="hero-actions">
                     <a href="contact.html" class="btn btn-primary">Get Started</a>
@@ -125,6 +125,75 @@
                 </div>
             </div>
         </section>
+
+        <section class="testimonials-block">
+            <div class="container">
+                <h2 class="section-title light reveal-up">What Our <span>Clients Say</span></h2>
+                <p class="section-subtitle reveal-up">Trusted by leaders who rely on us for mission-critical hiring</p>
+
+                <div class="testimonial-controls reveal-up">
+                    <button class="slider-btn" id="testimonialPrev" aria-label="Previous testimonial"><i class="bi bi-chevron-left"></i></button>
+                    <button class="slider-btn" id="testimonialNext" aria-label="Next testimonial"><i class="bi bi-chevron-right"></i></button>
+                </div>
+
+                <div class="testimonial-track reveal-up" id="testimonialTrack">
+                    <article class="testimonial-card">
+                        <p class="quote">Reliable partner with outstanding results. Their attention to detail and passion for excellence truly make a difference in our hiring outcomes.</p>
+                        <div class="author"><img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Rohan Kapoor"><div><h3>Rohan Kapoor</h3><p>Head of Engineering</p></div></div>
+                    </article>
+                    <article class="testimonial-card">
+                        <p class="quote">The quality of candidates you deliver and your ability to match them perfectly with our needs is unmatched.</p>
+                        <div class="author"><img src="https://randomuser.me/api/portraits/men/52.jpg" alt="William Anderson"><div><h3>William Anderson</h3><p>Director of Human Resources</p></div></div>
+                    </article>
+                    <article class="testimonial-card">
+                        <p class="quote">Your approach to recruitment is innovative and effective, consistently providing outstanding candidates who are a perfect fit.</p>
+                        <div class="author"><img src="https://randomuser.me/api/portraits/men/33.jpg" alt="James Carter"><div><h3>James Carter</h3><p>Director of Operations</p></div></div>
+                    </article>
+                    <article class="testimonial-card">
+                        <p class="quote">Exceptional responsiveness and deep understanding of our niche requirements. We saw immediate hiring improvements.</p>
+                        <div class="author"><img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Priya Malhotra"><div><h3>Priya Malhotra</h3><p>Talent Acquisition Lead</p></div></div>
+                    </article>
+                    <article class="testimonial-card">
+                        <p class="quote">HireGenyx transformed our hiring pipeline with precision and speed. The shortlist quality was outstanding from day one.</p>
+                        <div class="author"><img src="https://randomuser.me/api/portraits/men/41.jpg" alt="Daniel Brooks"><div><h3>Daniel Brooks</h3><p>VP of Talent Strategy</p></div></div>
+                    </article>
+                    <article class="testimonial-card">
+                        <p class="quote">From role discovery to onboarding support, the team delivered with consistency and strong communication throughout.</p>
+                        <div class="author"><img src="https://randomuser.me/api/portraits/women/31.jpg" alt="Ananya Sharma"><div><h3>Ananya Sharma</h3><p>People Operations Manager</p></div></div>
+                    </article>
+                    <article class="testimonial-card">
+                        <p class="quote">Their domain expertise in technical hiring helped us close key roles faster than any partner we worked with before.</p>
+                        <div class="author"><img src="https://randomuser.me/api/portraits/men/66.jpg" alt="Michael Reed"><div><h3>Michael Reed</h3><p>CTO</p></div></div>
+                    </article>
+                    <article class="testimonial-card">
+                        <p class="quote">Transparent process, proactive follow-ups, and top-tier candidates. We now treat HireGenyx as an extension of our team.</p>
+                        <div class="author"><img src="https://randomuser.me/api/portraits/women/52.jpg" alt="Sara Kim"><div><h3>Sara Kim</h3><p>Head of Recruitment</p></div></div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="growth-cta">
+            <div class="container">
+                <div class="growth-card reveal-up">
+                    <div class="growth-copy">
+                        <h2>Ready to <span>Accelerate Your Growth</span>?</h2>
+                        <p>Whether you need top-tier talent, proposal support, or strategic consulting, our experts are ready to help you win more business and scale with confidence.</p>
+                        <div class="growth-actions">
+                            <a href="contact.html" class="btn btn-primary">Get Started <i class="bi bi-arrow-right"></i></a>
+                            <a href="contact.html" class="btn growth-secondary"><i class="bi bi-telephone"></i> Talk to Sales</a>
+                        </div>
+                    </div>
+
+                    <div class="growth-stats">
+                        <article><h3>500+</h3><p>Successful Placements</p></article>
+                        <article><h3>250+</h3><p>Clients Served</p></article>
+                        <article><h3>10+</h3><p>Years Experience</p></article>
+                        <article><h3>98%</h3><p>Client Satisfaction</p></article>
+                    </div>
+                </div>
+            </div>
+        </section>
     </main>
     <div id="footer"></div>
 
@@ -139,6 +208,53 @@
         }, { threshold: 0.2 });
 
         revealItems.forEach((item) => observer.observe(item));
+
+        const typedTarget = document.getElementById('typedRed');
+        const words = ['Strategic Hiring', 'Proposal Development', 'Staff Augmentation'];
+        let wordIndex = 0;
+        let charIndex = 0;
+        let deleting = false;
+
+        const typeWord = () => {
+            const activeWord = words[wordIndex];
+            typedTarget.textContent = activeWord.slice(0, charIndex);
+
+            if (!deleting && charIndex < activeWord.length) {
+                charIndex += 1;
+                setTimeout(typeWord, 85);
+                return;
+            }
+
+            if (!deleting && charIndex === activeWord.length) {
+                deleting = true;
+                setTimeout(typeWord, 1100);
+                return;
+            }
+
+            if (deleting && charIndex > 0) {
+                charIndex -= 1;
+                setTimeout(typeWord, 45);
+                return;
+            }
+
+            deleting = false;
+            wordIndex = (wordIndex + 1) % words.length;
+            setTimeout(typeWord, 230);
+        };
+
+        typeWord();
+
+        const track = document.getElementById('testimonialTrack');
+        const prevBtn = document.getElementById('testimonialPrev');
+        const nextBtn = document.getElementById('testimonialNext');
+
+        const scrollTrack = (direction) => {
+            const amount = Math.min(420, track.clientWidth * 0.9);
+            track.scrollBy({ left: amount * direction, behavior: 'smooth' });
+        };
+
+        prevBtn.addEventListener('click', () => scrollTrack(-1));
+        nextBtn.addEventListener('click', () => scrollTrack(1));
     </script>
 </body>
 </html>

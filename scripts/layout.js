@@ -18,6 +18,9 @@
             }
         }
     };
+            const header = navbarTarget.querySelector(".site-header");
+            const header = navbarTarget.querySelector(".site-header");
+            const header = navbarTarget.querySelector(".site-header");
 
     const setupNavbarInteractions = (root) => {
         const toggleBtn = root.querySelector(".nav-toggle");
@@ -66,6 +69,26 @@
         });
     };
 
+            if (toggleBtn && nav) {
+                toggleBtn.addEventListener("click", () => {
+                    const expanded = toggleBtn.getAttribute("aria-expanded") === "true";
+                    toggleBtn.setAttribute("aria-expanded", String(!expanded));
+                    nav.classList.toggle("open", !expanded);
+                });
+            }
+
+            if (header) {
+                const syncScrollState = () => {
+                    header.classList.toggle("scrolled", window.scrollY > 50);
+                };
+
+                syncScrollState();
+                window.addEventListener("scroll", syncScrollState, { passive: true });
+            }
+        })
+        .catch(() => {
+            navbarTarget.innerHTML = "";
+        });
     if (navbarTarget) {
         fetch("components/navbar.html")
             .then((response) => {
