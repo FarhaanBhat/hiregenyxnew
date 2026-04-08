@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms and Conditions | HireGenyx</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style/global.css">
+    <link rel="stylesheet" href="style/legal.css">
+    <script src="scripts/layout.js" defer></script>
+</head>
+<body data-page="terms">
+    <div id="navbar"></div>
+
+    <main>
+        <section class="legal-hero terms-hero">
+            <div class="legal-hero-overlay"></div>
+            <div class="container legal-hero-content reveal-up">
+                <h1>Terms and <span>Conditions</span></h1>
+                <p>Please read these Terms and Conditions carefully before using HireGenyx Staffing Solutions website and services.</p>
+            </div>
+        </section>
+
+        <section class="legal-content">
+            <div class="container legal-stack">
+                <article class="legal-card reveal-up">
+                    <h2>Consent Policy - HireGenyx Staffing Solutions</h2>
+                    <p>HireGenyx Staffing Solutions ensures transparency in how users opt in to receive communications. Consent includes:</p>
+                    <ul>
+                        <li><strong>Brand Name:</strong> HireGenyx Staffing Solutions</li>
+                        <li><strong>Message Frequency:</strong> Communication frequency may vary by interaction.</li>
+                        <li><strong>Data Rights Disclosure:</strong> Standard message and data rates may apply.</li>
+                        <li><strong>Types of Messages:</strong> Account notifications, job alerts, and service updates.</li>
+                        <li><strong>Support:</strong> Text HELP or email info@hiregenyx.com for assistance.</li>
+                        <li><strong>Opt-Out:</strong> You may opt out anytime by replying STOP.</li>
+                    </ul>
+                </article>
+
+                <article class="legal-card reveal-up">
+                    <h2>1. Introduction</h2>
+                    <p>Welcome to HireGenyx Staffing Solutions. These Terms and Conditions govern your access and use of our website and related staffing services. By using our services, you agree to comply with these terms.</p>
+                </article>
+
+                <article class="legal-card reveal-up">
+                    <h2>2. Use of Services</h2>
+                    <h3>2.1 Eligibility</h3>
+                    <p>You must be at least 18 years old to use our services. By using this site, you confirm that you meet this requirement.</p>
+                    <h3>2.2 User Conduct</h3>
+                    <ul>
+                        <li>Violation of laws or regulations</li>
+                        <li>Infringing intellectual property rights</li>
+                        <li>Sending spam or abusive content</li>
+                        <li>Introducing harmful software or malicious code</li>
+                        <li>Attempting unauthorized system access</li>
+                    </ul>
+                </article>
+
+                <article class="legal-card reveal-up">
+                    <h2>3. Staffing Services</h2>
+                    <p>HireGenyx provides staffing and recruitment services in multiple regions. We may collect resumes, perform candidate communication, and coordinate with clients based on submitted information and consent.</p>
+                </article>
+
+                <article class="legal-card reveal-up">
+                    <h2>4. Intellectual Property Rights</h2>
+                    <p>All content on this website, including graphics, text, and software, is property of HireGenyx Staffing Solutions and protected by copyright and intellectual property laws.</p>
+                </article>
+
+                <article class="legal-card reveal-up">
+                    <h2>5. Limitation of Liability</h2>
+                    <p>HireGenyx will not be liable for indirect, incidental, or consequential damages resulting from the use of this website or services.</p>
+                </article>
+
+                <article class="legal-card reveal-up">
+                    <h2>6. Governing Law</h2>
+                    <p>These terms are governed by applicable laws of the United States. Any disputes will be handled under relevant jurisdictional processes.</p>
+                </article>
+
+                <article class="legal-card reveal-up">
+                    <h2>Contact Information</h2>
+                    <p>HireGenyx Staffing Solutions<br>Wilmington, DE 19801 - USA</p>
+                    <p>Email: <a href="mailto:info@hiregenyx.com">info@hiregenyx.com</a><br>Phone: +1 302-231-1622</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <div id="footer"></div>
+
+    <script>
+        const revealItems = document.querySelectorAll(".reveal-up");
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add("visible");
+                }
+            });
+        }, { threshold: 0.2 });
+        revealItems.forEach((item) => observer.observe(item));
+    </script>
+</body>
+</html>

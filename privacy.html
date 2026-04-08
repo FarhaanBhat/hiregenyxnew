@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy | HireGenyx</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style/global.css">
+    <link rel="stylesheet" href="style/legal.css">
+    <script src="scripts/layout.js" defer></script>
+</head>
+<body data-page="privacy">
+    <div id="navbar"></div>
+
+    <main>
+        <section class="legal-hero privacy-hero">
+            <div class="legal-hero-overlay"></div>
+            <div class="container legal-hero-content reveal-up">
+                <div class="hero-icon"><i class="bi bi-shield-check"></i></div>
+                <h1>Privacy Policy</h1>
+                <p>We are committed to protecting your personal information and maintaining transparency about how your data is collected, used, and safeguarded.</p>
+            </div>
+        </section>
+
+        <section class="legal-content">
+            <div class="container legal-stack">
+                <article class="legal-card reveal-up">
+                    <h2>Consent Policy - HireGenyx Staffing Solutions</h2>
+                    <p>HireGenyx Staffing Solutions ensures transparency in how we collect, store, and process your information. By engaging with our services, you consent to receive communications related to opportunities, updates, and support services.</p>
+                    <ul>
+                        <li>Brand Name Messaging and Marketing</li>
+                        <li>Message Frequency Updates</li>
+                        <li>Data rates and charges may apply</li>
+                        <li>Opt-out instructions (reply STOP anytime)</li>
+                        <li>Customer support assistance</li>
+                    </ul>
+                </article>
+
+                <article class="legal-card reveal-up">
+                    <h2>What Information Do We Gather?</h2>
+                    <p>We collect information from forms on our website such as contact details, employment history, resume information, and communication preferences. This information helps us provide better staffing services and relevant opportunities.</p>
+                </article>
+
+                <article class="legal-card reveal-up">
+                    <h2>Information Security</h2>
+                    <p>We are committed to protecting your data using advanced encryption technologies and secure infrastructure.</p>
+                    <div class="legal-check-grid">
+                        <p><i class="bi bi-check2"></i>SSL encrypted connections</p>
+                        <p><i class="bi bi-check2"></i>Secure data storage</p>
+                        <p><i class="bi bi-check2"></i>Access control systems</p>
+                        <p><i class="bi bi-check2"></i>Protection from unauthorized access</p>
+                    </div>
+                </article>
+
+                <article class="legal-card reveal-up">
+                    <h2>Disclosure of Information</h2>
+                    <p>We do not sell, trade, or rent your personal information. Data may only be shared when required by law, contractual obligation, or compliance requirements.</p>
+                </article>
+
+                <article class="legal-card reveal-up">
+                    <h2>User Consent</h2>
+                    <p>By accessing or using our website, you agree to the terms outlined in this policy and consent to the collection and use of your information accordingly.</p>
+                </article>
+
+                <article class="legal-card reveal-up" id="cookies">
+                    <h2>Cookies</h2>
+                    <p>Our website uses cookies to improve browsing experience, analyze traffic, and personalize service delivery. You can control cookie preferences through your browser settings.</p>
+                </article>
+
+                <article class="legal-card reveal-up">
+                    <h2>Changes to this Privacy Policy</h2>
+                    <p>Updates to this policy may be posted on this page from time to time. Continued use of our website after any update indicates acceptance of the revised policy.</p>
+                </article>
+
+                <article class="legal-card reveal-up">
+                    <h2>Contact Us</h2>
+                    <p>If you have any concerns regarding this policy or your data usage, please contact us at <a href="mailto:info@hiregenyx.com">info@hiregenyx.com</a> or +1 302-231-1622.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <div id="footer"></div>
+
+    <script>
+        const revealItems = document.querySelectorAll(".reveal-up");
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add("visible");
+                }
+            });
+        }, { threshold: 0.2 });
+        revealItems.forEach((item) => observer.observe(item));
+    </script>
+</body>
+</html>

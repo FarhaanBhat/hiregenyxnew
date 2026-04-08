@@ -1,37 +1,102 @@
 (function () {
     const navbarTarget = document.getElementById("navbar");
-    if (!navbarTarget) return;
+    const footerTarget = document.getElementById("footer");
 
-    fetch("components/navbar.html")
-        .then((response) => {
-            if (!response.ok) {
-                throw new Error("Failed to load navbar component");
+    const setActiveNav = (root) => {
+        const activePage = document.body.dataset.page;
+        if (!activePage) return;
+
+        const activeLink = root.querySelector(`[data-nav="${activePage}"]`);
+        if (activeLink) {
+            activeLink.classList.add("active");
+        }
+
+        if (activePage === "services") {
+            const servicesToggle = root.querySelector(".services-toggle");
+            if (servicesToggle) {
+                servicesToggle.classList.add("active");
             }
-            return response.text();
-        })
-        .then((markup) => {
-            navbarTarget.innerHTML = markup;
+        }
+    };
 
-            const activePage = document.body.dataset.page;
-            if (activePage) {
-                const activeLink = navbarTarget.querySelector(`[data-nav="${activePage}"]`);
-                if (activeLink) {
-                    activeLink.classList.add("active");
+    const setupNavbarInteractions = (root) => {
+        const toggleBtn = root.querySelector(".nav-toggle");
+        const nav = root.querySelector(".site-nav");
+        const servicesMenu = root.querySelector(".services-menu");
+        const servicesToggle = root.querySelector(".services-toggle");
+
+        const closeServicesMenu = () => {
+            if (!servicesMenu || !servicesToggle) return;
+            servicesMenu.classList.remove("open");
+            servicesToggle.setAttribute("aria-expanded", "false");
+        };
+
+        if (toggleBtn && nav) {
+            toggleBtn.addEventListener("click", () => {
+                const expanded = toggleBtn.getAttribute("aria-expanded") === "true";
+                toggleBtn.setAttribute("aria-expanded", String(!expanded));
+                nav.classList.toggle("open", !expanded);
+            });
+        }
+
+        if (servicesMenu && servicesToggle) {
+            servicesToggle.addEventListener("click", () => {
+                const expanded = servicesToggle.getAttribute("aria-expanded") === "true";
+                servicesMenu.classList.toggle("open", !expanded);
+                servicesToggle.setAttribute("aria-expanded", String(!expanded));
+            });
+
+            document.addEventListener("click", (event) => {
+                if (!servicesMenu.contains(event.target)) {
+                    closeServicesMenu();
                 }
-            }
+            });
+        }
 
-            const toggleBtn = navbarTarget.querySelector(".nav-toggle");
-            const nav = navbarTarget.querySelector(".site-nav");
-
-            if (toggleBtn && nav) {
-                toggleBtn.addEventListener("click", () => {
-                    const expanded = toggleBtn.getAttribute("aria-expanded") === "true";
-                    toggleBtn.setAttribute("aria-expanded", String(!expanded));
-                    nav.classList.toggle("open", !expanded);
-                });
-            }
-        })
-        .catch(() => {
-            navbarTarget.innerHTML = "";
+        root.querySelectorAll(".site-nav a").forEach((link) => {
+            link.addEventListener("click", () => {
+                if (nav) {
+                    nav.classList.remove("open");
+                }
+                if (toggleBtn) {
+                    toggleBtn.setAttribute("aria-expanded", "false");
+                }
+                closeServicesMenu();
+            });
         });
+    };
+
+    if (navbarTarget) {
+        fetch("components/navbar.html")
+            .then((response) => {
+                if (!response.ok) {
+                    throw new Error("Failed to load navbar component");
+                }
+                return response.text();
+            })
+            .then((markup) => {
+                navbarTarget.innerHTML = markup;
+                setActiveNav(navbarTarget);
+                setupNavbarInteractions(navbarTarget);
+            })
+            .catch(() => {
+                navbarTarget.innerHTML = "";
+            });
+    }
+
+    if (footerTarget) {
+        fetch("components/footer.html")
+            .then((response) => {
+                if (!response.ok) {
+                    throw new Error("Failed to load footer component");
+                }
+                return response.text();
+            })
+            .then((markup) => {
+                footerTarget.innerHTML = markup;
+            })
+            .catch(() => {
+                footerTarget.innerHTML = "";
+            });
+    }
 })();

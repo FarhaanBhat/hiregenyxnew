@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services | HireGenyx</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style/global.css">
+    <link rel="stylesheet" href="style/services.css">
+    <script src="scripts/layout.js" defer></script>
+</head>
+<body data-page="services">
+    <div id="navbar"></div>
+
+    <main>
+        <section class="services-hero" id="serviceHero">
+            <div class="services-hero-overlay"></div>
+            <div class="container services-hero-content reveal-up">
+                <p class="service-chip">Our Services</p>
+                <h1 id="serviceTitle">Technology Consulting</h1>
+                <p id="serviceLead">
+                    Turning technology into a business advantage. Our Technology Consulting services are designed to help
+                    organizations align their technology strategy with business goals.
+                </p>
+                <div class="service-hero-actions">
+                    <a href="contact.html" class="btn btn-primary">Talk to an Expert <span>&rarr;</span></a>
+                    <a href="home.html#services" class="btn btn-ghost">Back to Services</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="service-overview">
+            <div class="container overview-grid">
+                <div class="overview-copy reveal-up">
+                    <p class="section-chip">OVERVIEW</p>
+                    <h2 id="overviewHeading">Technology Consulting</h2>
+                    <div id="overviewBody">
+                        <p>
+                            We work closely with your leadership and technical teams to define practical roadmaps, modernize systems,
+                            and implement scalable solutions. Whether you are planning transformation or optimizing platforms,
+                            we provide outcomes-focused guidance at every stage.
+                        </p>
+                        <p>
+                            The result: faster execution, better decisions, and long-term technology value.
+                        </p>
+                    </div>
+                </div>
+                <div class="overview-image reveal-up">
+                    <img id="overviewImage" src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1400&q=80" alt="Technology consulting meeting">
+                </div>
+            </div>
+        </section>
+
+        <section class="deliver-section">
+            <div class="container">
+                <h2 class="deliver-title reveal-up">What We <span>Deliver</span></h2>
+                <div class="deliver-grid">
+                    <article class="deliver-card reveal-up">
+                        <i class="bi bi-bullseye"></i>
+                        <h3 id="deliverOneTitle">Technology Strategy</h3>
+                        <p id="deliverOneText">Clear roadmaps aligned with business outcomes and growth plans.</p>
+                    </article>
+                    <article class="deliver-card reveal-up">
+                        <i class="bi bi-lightning-charge"></i>
+                        <h3 id="deliverTwoTitle">Digital Transformation</h3>
+                        <p id="deliverTwoText">Modernization of platforms, processes, and customer experiences.</p>
+                    </article>
+                    <article class="deliver-card reveal-up">
+                        <i class="bi bi-shield-check"></i>
+                        <h3 id="deliverThreeTitle">Architecture and Security</h3>
+                        <p id="deliverThreeText">Scalable, secure, and resilient system design and governance.</p>
+                    </article>
+                    <article class="deliver-card reveal-up">
+                        <i class="bi bi-people"></i>
+                        <h3 id="deliverFourTitle">Team Enablement</h3>
+                        <p id="deliverFourText">Process, tooling, and skills support to help teams deliver better outcomes.</p>
+                    </article>
+                    <article class="deliver-card reveal-up">
+                        <i class="bi bi-globe2"></i>
+                        <h3 id="deliverFiveTitle">Scalable Platforms</h3>
+                        <p id="deliverFiveText">Cloud-ready and future-proof solutions built for sustainable growth.</p>
+                    </article>
+                    <article class="deliver-card reveal-up">
+                        <i class="bi bi-briefcase"></i>
+                        <h3 id="deliverSixTitle">Execution Support</h3>
+                        <p id="deliverSixText">From planning to delivery, our experts stay with you through implementation.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="service-why">
+            <div class="container">
+                <h2 class="why-title reveal-up">Why Choose HireGenyx</h2>
+                <p class="why-subtitle reveal-up">We combine business understanding, technical depth, and practical delivery experience to help you achieve measurable results.</p>
+                <div class="why-list">
+                    <p class="reveal-up"><i class="bi bi-check2-circle"></i><span id="whyOne">Business-first approach focused on outcomes, not just technology.</span></p>
+                    <p class="reveal-up"><i class="bi bi-check2-circle"></i><span id="whyTwo">Experienced consultants across enterprise and growth-stage environments.</span></p>
+                    <p class="reveal-up"><i class="bi bi-check2-circle"></i><span id="whyThree">Proven frameworks for faster and more reliable execution.</span></p>
+                    <p class="reveal-up"><i class="bi bi-check2-circle"></i><span id="whyFour">Scalable engagement models tailored to your needs.</span></p>
+                </div>
+            </div>
+        </section>
+
+        <section class="service-cta-wrap">
+            <div class="service-cta-overlay"></div>
+            <div class="container">
+                <div class="service-cta-card reveal-up">
+                    <h2>Let's discuss your goals</h2>
+                    <p id="ctaText">Talk to our consultants about how we can help you build, modernize, and scale with confidence.</p>
+                    <div class="service-hero-actions">
+                        <a href="contact.html" class="btn btn-primary">Contact Us <span>&rarr;</span></a>
+                        <a href="home.html#services" class="btn btn-outline">View All Services</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="footer"></div>
+
+    <script>
+        const servicesContent = {
+            "technology-consulting": {
+                title: "Technology Consulting",
+                lead: "Turning technology into a business advantage. Our Technology Consulting services are designed to help organizations align their technology strategy with business goals.",
+                heading: "Technology Consulting",
+                heroImage: "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1800&q=80",
+                image: "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1400&q=80",
+                paragraphs: [
+                    "Turning technology into a business advantage. Our Technology Consulting services are designed to help organizations align their technology strategy with business goals. We work closely with leadership and technical teams to define practical roadmaps, modernize systems, and implement scalable solutions.",
+                    "Whether you are planning digital transformation, optimizing existing platforms, or building new products, our experts provide practical, outcome-focused guidance at every stage. The result: faster execution, better decisions, and long-term technology value."
+                ]
+            },
+            "staff-augmentation": {
+                title: "Staff Augmentation",
+                lead: "Flexible team scaling for your business needs.",
+                heading: "Staff Augmentation",
+                heroImage: "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1800&q=80",
+                image: "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1400&q=80",
+                paragraphs: [
+                    "Flexible team augmentation solutions that help you scale your workforce. We provide pre-vetted professionals to work seamlessly with your existing teams, ensuring quality and quick integration.",
+                    "Whether you need short-term support for urgent milestones or long-term augmentation for strategic programs, we match talent to your exact role and delivery needs while keeping hiring friction low."
+                ]
+            },
+            "rpo": {
+                title: "RPO",
+                lead: "Complete recruitment process outsourcing to streamline your hiring and reduce costs while accessing top talent.",
+                heading: "RPO",
+                heroImage: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1800&q=80",
+                image: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1400&q=80",
+                paragraphs: [
+                    "Recruitment Process Outsourcing (RPO) is a comprehensive staffing solution where we take ownership of your entire recruitment process. From job analysis and candidate sourcing to screening, interviewing, and onboarding, our team manages every step.",
+                    "Whether you need to hire one position or build an entire department, our flexible RPO solutions adapt to your business needs. We handle compliance, background checks, and candidate experience so your HR team can focus on strategic priorities.",
+                    "The result: faster hiring cycles, better candidate quality, reduced overhead, and predictable recruitment costs."
+                ]
+            },
+            "proposal-development": {
+                title: "Proposal Development",
+                lead: "Win more business with compliant, high-impact proposals tailored to your market and evaluation criteria.",
+                heading: "Proposal Development",
+                heroImage: "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1800&q=80",
+                image: "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1400&q=80",
+                paragraphs: [
+                    "Our Proposal Development service helps you create compelling, professional proposals that win contracts. We combine strategic messaging with compliance expertise to ensure your bid stands out while meeting all client requirements.",
+                    "From RFP analysis and proposal planning to writing, design, and final review, we handle every aspect with strict quality assurance to maintain accuracy, consistency, and compliance.",
+                    "The result: higher proposal quality, faster turnaround, improved bid competitiveness, and more wins."
+                ]
+            },
+            "permanent-staffing": {
+                title: "Permanent Staffing",
+                lead: "Find and hire top-tier permanent talent that fits your culture and drives long-term business success.",
+                heading: "Permanent Staffing",
+                heroImage: "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1800&q=80",
+                image: "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1400&q=80",
+                paragraphs: [
+                    "Permanent Staffing connects you with highly vetted professionals ready to become core members of your team. We handle end-to-end recruitment to identify candidates with the right technical skills and cultural fit.",
+                    "Our process goes beyond resume matching. We run in-depth interviews, skill assessments, and fit evaluations so every candidate presented is ready to contribute from day one.",
+                    "The result: faster hiring, reduced time-to-productivity, stronger retention, and long-term team stability."
+                ]
+            },
+            "global-recruitment": {
+                title: "Global Recruitment",
+                lead: "Access top talent from around the world and build a diverse, high-performing workforce without geographic limitations.",
+                heading: "Global Recruitment",
+                heroImage: "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1800&q=80",
+                image: "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1400&q=80",
+                paragraphs: [
+                    "Global Recruitment opens doors to talent worldwide, allowing you to access the best candidates regardless of location. Whether you need specialists in one region or a distributed international team, we make global hiring simple and compliant.",
+                    "Our recruiter network and regional partnerships enable fast, high-quality sourcing across markets. We manage international compliance, visa coordination, and local hiring requirements to reduce complexity for your organization.",
+                    "The result: broader talent access, faster expansion support, and confident global hiring."
+                ]
+            }
+        };
+
+        const aliases = {
+            "permenant-staffing": "permanent-staffing",
+            "global-recruitmentr": "global-recruitment",
+            "proposal-devlopment": "proposal-development"
+        };
+
+        const queryService = new URLSearchParams(window.location.search).get("service");
+        const pathParts = window.location.pathname.split("/").filter(Boolean);
+        const pathService = pathParts[pathParts.length - 1] && pathParts[pathParts.length - 1] !== "services" && pathParts[pathParts.length - 1] !== "services.html"
+            ? pathParts[pathParts.length - 1]
+            : null;
+
+        const rawServiceKey = queryService || pathService || "technology-consulting";
+        const normalizedServiceKey = aliases[rawServiceKey] || rawServiceKey;
+        const selected = servicesContent[normalizedServiceKey] || servicesContent["technology-consulting"];
+
+        document.getElementById("serviceTitle").textContent = selected.title;
+        document.getElementById("serviceLead").textContent = selected.lead;
+        document.getElementById("overviewHeading").textContent = selected.heading;
+        document.getElementById("serviceHero").style.backgroundImage = `url("${selected.heroImage}")`;
+        document.getElementById("overviewImage").src = selected.image;
+        document.getElementById("overviewImage").alt = selected.title + " service image";
+
+        const overviewBody = document.getElementById("overviewBody");
+        overviewBody.innerHTML = "";
+        selected.paragraphs.forEach((copy, index) => {
+            const p = document.createElement("p");
+            p.textContent = copy;
+            if (index === selected.paragraphs.length - 1) {
+                p.classList.add("overview-result");
+            }
+            overviewBody.appendChild(p);
+        });
+
+        const revealItems = document.querySelectorAll(".reveal-up");
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add("visible");
+                }
+            });
+        }, { threshold: 0.2 });
+        revealItems.forEach((item) => observer.observe(item));
+    </script>
+</body>
+</html>
