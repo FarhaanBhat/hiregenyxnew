@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Careers | HireGenyx</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style/global.css">
+    <link rel="stylesheet" href="style/career.css">
+    <script src="scripts/layout.js" defer></script>
+</head>
+<body data-page="career">
+    <div id="navbar"></div>
+
+    <main>
+        <section class="career-hero">
+            <div class="career-hero-overlay"></div>
+            <div class="container hero-inner reveal-up">
+                <h1>Discover Inspiring Career <span>Opportunities</span></h1>
+                <p>Find meaningful roles that align with your ambition and talent.</p>
+            </div>
+        </section>
+
+        <section class="hiring-framework">
+            <div class="container framework-grid">
+                <article class="framework-preview reveal-up" id="frameworkPreview">
+                    <img id="frameworkImage" src="https://images.unsplash.com/photo-1586281380349-632531db7ed4?auto=format&fit=crop&w=1200&q=80" alt="Resume and hiring process desk">
+                    <div class="framework-copy">
+                        <h3 id="frameworkTitle">Application Submission</h3>
+                        <p id="frameworkDescription">Submit your application through our online portal. Ensure your resume is updated and tailored to the role you are applying for.</p>
+                    </div>
+                </article>
+
+                <div class="framework-steps reveal-up">
+                    <h2>Our Hiring <span>Framework</span></h2>
+                    <div class="steps-list" role="tablist" aria-label="Hiring framework steps">
+                        <button class="step-item active" role="tab" aria-selected="true" data-title="Application Submission" data-description="Submit your application through our online portal. Ensure your resume is updated and tailored to the role you are applying for." data-image="https://images.unsplash.com/photo-1586281380349-632531db7ed4?auto=format&fit=crop&w=1200&q=80">
+                            <span class="step-num">01</span>
+                            <span class="step-text">Application Submission</span>
+                        </button>
+                        <button class="step-item" role="tab" aria-selected="false" data-title="Initial Screening" data-description="Our recruitment team reviews your profile and evaluates your fit for the opportunity and client requirements." data-image="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=1200&q=80">
+                            <span class="step-num">02</span>
+                            <span class="step-text">Initial Screening</span>
+                        </button>
+                        <button class="step-item" role="tab" aria-selected="false" data-title="First Interview" data-description="A focused discussion to assess your communication, domain expertise, and alignment with the role expectations." data-image="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1200&q=80">
+                            <span class="step-num">03</span>
+                            <span class="step-text">First Interview</span>
+                        </button>
+                        <button class="step-item" role="tab" aria-selected="false" data-title="Technical / Skill Assessment" data-description="Depending on the role, we conduct a practical or technical assessment to evaluate core capabilities." data-image="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80">
+                            <span class="step-num">04</span>
+                            <span class="step-text">Technical / Skill Assessment</span>
+                        </button>
+                        <button class="step-item" role="tab" aria-selected="false" data-title="Final Interview" data-description="Final interaction with stakeholders to confirm role fit, expectations, and the next steps for onboarding." data-image="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=1200&q=80">
+                            <span class="step-num">05</span>
+                            <span class="step-text">Final Interview</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="opportunities-band">
+            <div class="opportunities-overlay"></div>
+            <div class="container band-inner reveal-up">
+                <h2>Current <span>Opportunities</span></h2>
+                <p>Find a role that matches your skills and career aspirations.</p>
+            </div>
+        </section>
+
+        <section class="application-section">
+            <div class="container">
+                <div class="application-card reveal-up">
+                    <aside class="application-info">
+                        <h3>Apply for this role</h3>
+                        <p>Submit your details and resume. Our team will review your application shortly.</p>
+                        <div class="contact-block">
+                            <span>CONTACT</span>
+                            <a href="mailto:careers@hiregenyx.com">careers@hiregenyx.com</a>
+                        </div>
+                    </aside>
+
+                    <form class="application-form" action="#" method="post">
+                        <div class="form-grid">
+                            <label>
+                                First Name
+                                <input type="text" name="firstName" placeholder="John" required>
+                            </label>
+                            <label>
+                                Last Name
+                                <input type="text" name="lastName" placeholder="Doe" required>
+                            </label>
+                            <label>
+                                Email
+                                <input type="email" name="email" placeholder="john@example.com" required>
+                            </label>
+                            <label>
+                                Position
+                                <select name="position" required>
+                                    <option value="" selected disabled>Select role</option>
+                                    <option value="recruiter">Recruitment Consultant</option>
+                                    <option value="manager">Talent Acquisition Manager</option>
+                                    <option value="rpo">RPO Specialist</option>
+                                    <option value="analyst">HR Operations Analyst</option>
+                                </select>
+                            </label>
+                        </div>
+
+                        <label class="full-width">
+                            Cover Letter
+                            <textarea name="coverLetter" rows="4" placeholder="Briefly describe your experience..."></textarea>
+                        </label>
+
+                        <label class="full-width upload-field">
+                            Resume (PDF)
+                            <input type="file" name="resume" accept="application/pdf">
+                            <span class="upload-box">
+                                Click to upload resume
+                                <small>PDF - Max 5MB</small>
+                            </span>
+                        </label>
+
+                        <button type="submit" class="btn btn-primary submit-btn">Submit Application</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="footer"></div>
+
+    <script>
+        const revealItems = document.querySelectorAll('.reveal-up');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.2 });
+        revealItems.forEach((item) => observer.observe(item));
+
+        const stepItems = document.querySelectorAll('.step-item');
+        const frameworkImage = document.getElementById('frameworkImage');
+        const frameworkTitle = document.getElementById('frameworkTitle');
+        const frameworkDescription = document.getElementById('frameworkDescription');
+
+        stepItems.forEach((button) => {
+            button.addEventListener('click', () => {
+                stepItems.forEach((item) => {
+                    item.classList.remove('active');
+                    item.setAttribute('aria-selected', 'false');
+                });
+
+                button.classList.add('active');
+                button.setAttribute('aria-selected', 'true');
+
+                frameworkImage.src = button.dataset.image;
+                frameworkTitle.textContent = button.dataset.title;
+                frameworkDescription.textContent = button.dataset.description;
+            });
+        });
+    </script>
+</body>
+</html>

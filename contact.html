@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | HireGenyx</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style/global.css">
+    <link rel="stylesheet" href="style/contact.css">
+    <script src="scripts/layout.js" defer></script>
+</head>
+<body data-page="contact">
+    <div id="navbar"></div>
+
+    <main>
+        <section class="contact-hero">
+            <div class="contact-hero-overlay"></div>
+            <div class="container contact-hero-inner reveal-up">
+                <h1>Contact <span>HireGenyx</span></h1>
+                <p>Have questions about our services or want to start a project? Our team will respond within 24 hours.</p>
+                <a href="#appointment" class="btn btn-primary">Book Consultation</a>
+            </div>
+        </section>
+
+        <section class="contact-body" id="appointment">
+            <div class="container contact-grid">
+                <div class="contact-left reveal-up">
+                    <h2>Mailing Address</h2>
+
+                    <article class="info-card">
+                        <h3><i class="bi bi-geo-alt" aria-hidden="true"></i> Postal Address</h3>
+                        <p>Head Office: Wilmington, DE 19801 - USA</p>
+                        <p>Branch Office: Srinagar, J&amp;K 190021 - India</p>
+                    </article>
+
+                    <article class="info-card">
+                        <h3><i class="bi bi-telephone" aria-hidden="true"></i> Business Phone</h3>
+                        <p>+1 302-231-1622 USA</p>
+                        <p>+91 7780984005 India</p>
+                    </article>
+
+                    <article class="info-card">
+                        <h3><i class="bi bi-envelope" aria-hidden="true"></i> Email Address</h3>
+                        <p><a href="mailto:info@hiregenyx.com">info@hiregenyx.com</a></p>
+                    </article>
+                </div>
+
+                <div class="contact-right reveal-up">
+                    <h2>Book An Appointment</h2>
+                    <form class="appointment-form" action="#" method="post">
+                        <div class="inline-grid">
+                            <label>
+                                <span class="sr-only">Your Name</span>
+                                <input type="text" name="name" placeholder="Your Name" required>
+                            </label>
+                            <label>
+                                <span class="sr-only">Email</span>
+                                <input type="email" name="email" placeholder="Email" required>
+                            </label>
+                        </div>
+
+                        <label>
+                            <span class="sr-only">Phone Number</span>
+                            <input type="tel" name="phone" placeholder="Phone Number" required>
+                        </label>
+
+                        <label>
+                            <span class="sr-only">Message</span>
+                            <textarea name="message" rows="6" placeholder="Write here message" required></textarea>
+                        </label>
+
+                        <label class="terms-row">
+                            <input type="checkbox" name="terms" required>
+                            <span>By providing your phone number, you agree to receive calls or texts from HireGenyx. <a href="#">Privacy Policy</a> | <a href="#">Terms &amp; Conditions</a></span>
+                        </label>
+
+                        <button type="submit" class="btn btn-primary submit-btn">Submit</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section class="map-wrap reveal-up">
+            <iframe
+                title="HireGenyx Location Map"
+                src="https://www.openstreetmap.org/export/embed.html?bbox=74.72%2C34.02%2C74.91%2C34.17&layer=mapnik&marker=34.0837%2C74.7973"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                aria-label="Map showing Srinagar branch location">
+            </iframe>
+        </section>
+    </main>
+
+    <div id="footer"></div>
+
+    <script>
+        const revealItems = document.querySelectorAll('.reveal-up');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.2 });
+
+        revealItems.forEach((item) => observer.observe(item));
+    </script>
+</body>
+</html>
